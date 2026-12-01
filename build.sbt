@@ -2,7 +2,7 @@ val helidonVersion = "27.0.2"
 val scalafxVersion = "27.0.0-R39"
 val logbackVersion = "1.6.6"
 val scalatestVersion = "3.2.19"
-val oxVersion = "1.1.1"
+val oxVersion = "1.1.2"
 
 lazy val common = Defaults.coreDefaultSettings ++ Seq(
   organization := "objektwerks",
